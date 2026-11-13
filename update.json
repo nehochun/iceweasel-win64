@@ -1,0 +1,10 @@
+{
+  "__browser_name__": {
+    "__os_arch__": {
+      "__locale__": {
+        "version": "__release_version__",
+        "url": "__download_url__"
+      }
+    }
+  }
+}
