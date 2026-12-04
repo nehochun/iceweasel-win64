@@ -2,7 +2,7 @@
   "IceCat": {
     "win_x86-64": {
       "en-US": {
-        "version": "153.8.0",
+        "version": "153.9.0",
         "url": "https://github.com/nehochun/icecat-win64/releases/download/v153.8.0/icecat-153.8.0.en-US.win64.installer.exe"
       }
     }
